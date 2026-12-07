@@ -50,16 +50,47 @@ She was still in there. She created this to prevent them from chasing her. The w
 
 ## The Capture
 
-The town searched for her the entire night. They checked every house in the town and searched the woods the best they could, but no one could find her. She hid in the night within the shadows. They were all scattered searching for her. One man, named Henry, was searching the perimeter around the town. He didn't hold a torch. He wanted to be able to sneak up on the witch. The torch would give away his location. 
+A loud knock on the front door shot through the house. Sapphira was in the kitchen sorting herbs as her mother answered the door. She couldn't hear any of the conversation until her mother called her. There was an older man at the door. He was dressed in white robes. There were two men behind him with robes that were plainer. 
 
-He walked slowly. The grass beneath his feet crunched softly, perfect for not drawing too much attention. He walked the same path over and over again all night until he saw a lone figure up ahead. A woman walked out of the woods. Her skirt scratched against the grass. The jogged towards the town. Henry quickly followed her. He crouched slightly as he ran. Even though he wanted to reach her quickly, he didn't want her to see him before he was able to get close. Luckily, she was focused on something ahead of her and didn't see him at all. 
+"Are you Sapphira Johnson?"
+
+"Yes," she said softly. She was confused.
+
+"We had a report that you and your mother might be participating in witchcraft. We need you both to come with us to the church for questioning."
+
+"What?" Margaret exclaimed. "I think you're mistaken sir, we aren't practicing witchcraft. We just make medicine."
+
+"I understand you refuse the claims, but we must check for sure."
+
+The two men grabbed them by the arm and led them out of the house. Sapphira struggled against the man's grip. Her mother shook her head softly with a tense look. She stopped struggling and let the men lead her to the church. Everyone stared at them as they walked. Neighbors and clients stared at them with worry and fear. They all knew what was happening. Sapphira had seen this same event happen before. Only this time she was the one being taken. 
+
+They made it to the church quickly and they were led into a room. They were both interrogated. They started by asking them simple questions but when they weren't getting the answers they wanted the questioning got violent. They tortured them for hours, but they still didn't budge. After hours they were finally left alone for a few minutes. 
+
+"Mom, what do we do?" Sapphira struggled to speak.
+
+Her mother didn't respond for a long time. "I don't know. I don't think we're getting out of this."
+She wanted to cry, but she had no more energy. She felt empty. She couldn't do anything. She couldn't move. She couldn't think. She could barely breathe. 
+
+"Should we confess?" she asked quietly.
+
+It was silent for a long moment. "We didn't do anything wrong. But it might be the only way to stop this."
+
+The men came back into the room. They stood in front of them; towering over them as they sat on the floor. "Are you ready to confess to your crimes of witchcraft?" 
+
+They both stayed quiet for a moment. Sapphira could hear ringing in her ear. 
+
+"I confess," her mother said next to her. Sapphira's face crumbled in grief. 
+
+"I confess," she echoed her mother.
+
+They were both dragged up off the floor and carried outside the church. They were led to the middle of the town. There was a large stake of wood with a large pile of wood surrounding it. They had already set up for the deaths. They didn't even need to confess for their deaths to be sealed. They were both placed on the stake. Sapphira couldn't see her mother. They placed her on the other side of the stake. They were back to back. She could only see the crowd forming in front of her. 
 
 {% capture chile_nm_text %}
-He ran up behind her and grabbed a fistful of her hair. She yelped as he pulled her back. She struggled against his grip but he held her hair tightly. 
+There were familiar faces in the crowd. She saw her neighbors. The Marshalls. The Herts. Thomas was also standing in the crowd. He looked at her with sadness but something else was there. He seemed to have a knowing look in his eye. 
 
-"I caught the witch!" he shouted into the night. He walked her towards the middle of town while shouting it over and over. His call brought everyone back into town. Soon enough, everyone formed a crowd around Henry and Sylvia. Their torches lit up all of them. It burned against their skin.
+"These two will be burned for the crime of witchcraft. They have been consulting evil to make substances for the town. They are not making medicine. They are making poison!" One of the men shouted into the crowd. 
 
-"Let's kill her at dawn!" the crowd shouted. They chanted it.
+There were collective gasps and murmuring. Sapphira looked at the ground. She couldn't stand to look at her neighbors after hearing the lies. She didn't want their looks of disgust to be the last things she saw. The man stood in front of her with a torch in his hand. He lit the wood underneath her feet. Warmth immediately prickled her skin. The man walked behind her and lit the wood underneath her mother's feet. 
 {% endcapture %}
 
 {% include images/figure-wrap.html
@@ -71,9 +102,9 @@ He ran up behind her and grabbed a fistful of her hair. She yelped as he pulled 
   text=chile_nm_text
 %}
 
-Over the course of the next hour, they kept her chained up as they set up the large wooden stake. Sylvia watched as they set up her death. The light then reached over the horizon. The sun's glow casted over the town. Henry and another man grabbed Sylvia and dragged her to the stake. She didn't struggle, she just let them take her. She stared at the ground as they tied her to the wooden pole. Henry was giving a speech to the town. Sylvia guessed it was something about eliminating evil from the town but it was muffled in her ears. She quietly waited for her end. 
+The crackling wood grew bigger by the second. Soon enough the fire spread to all the wood on the bottom. It was catching the bottom of the stake. Sapphira tried to endure it. She held her head high. She thought about all the moments she spent in the woods and the time she made medicine with her mother. All of her memories were flashing through her mind. They were keeping her attention away from what was happening. 
 
-She felt the heat first. Her skin warmed once they lit the stake on fire. She recognized the crackling of the wood second. It popped in her ears loudly. All around her the fire grew bigger and louder. She tried to hold in her pain and fear. She didn't want to satisfy any of the people watching her. But the fire began to burn her skin. She screamed. She looked down and saw her legs turning black. Her skin was charring right before her eyes. It seemed like she was standing their forever, as her body thrashed in the flames. She fought for relief. After what felt like hours, the pain disappeared. She was finally free of the torture when she took her final breath. 
+A sharp pain rushed through her body. The fire caught on the bottom of her dress. It burned her skin, making it bubble up. She cried in pain. She couldn't ignore it anymore. Her mind stopped thinking. It could only focus on the pain. She screamed. She looked down and saw her legs turning black. Her skin was charring right before her eyes. It seemed like she was standing their forever, as her body thrashed in the flames. She fought for relief. After what felt like hours, the pain disappeared. She was finally free of the torture when she took her final breath. 
 
 ## The Aftermath
 
