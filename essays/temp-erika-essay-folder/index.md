@@ -199,11 +199,27 @@ Others in the town moved on with their lives, but the didn't forget about what h
   text=chile_nm_text
 %}
 
-After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^7] They felt that if they carved the mark there they were the most protected.
+"Where do we carve it?" a woman asked. 
+
+"Carve it in any place on your home. It can be outside of your house or inside. All that matters is that this symbol is deeply carved into the wood." 
+
+The priest then looked at Mrs. Marshall who was sitting in the front row. 
+
+"You'll need to carve a lot of markings. Your home has been invested with evil. You need to get rid of it immediately."
+
+Mrs. Marshall looked up in horror. As soon as the priest let them go, she rushed home. She grabbed her husband small hunting knife and got to work. She carved into every wooden surface of her house. She carved in the front door five times, each one in a different space. Some of her carvings were on the outside some on the inside. She next carved into the walls of the house. She did this outside and inside as well. After that, she carved into the floor. She spaced her markings up until she made it to Henry's room. Her carvings then overlapped as she marked Henry's room. She carved into the wall, the floor, and the bed post. The entire room was carved up. There was not one space that was left blank. 
+
+She then moved to the furniture. The table's were carved into, even on its legs. Each chair was carved into. She carved into the rest of the beds as well. Finally, she ending her carving with the fireplace. She carved the layered V's on the wooden mantel of the fireplace. The heart was the central part of the home. [^7] She made sure to carve as much as she could. She felt that the mark being carved here would make her the most protected. 
 
 [^7]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
 
-The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there and the Marshall house was a noticeable reminder of what had happened.
+Mr. Marshall walked in as she was finishing her last carving on the hearth. 
+
+"What are you doing?" he walked in hastily. He looked around and saw that the house was carved into inside as well. He had noticed the carvings from outside. No one else in the town had carved into their house like this. They only put one or two carvings. But Mrs. Marshall had carved hundreds. 
+
+"I'm making sure we're protected. The priest said that we had immense evil in our home. He said to get rid of it immediately." Mrs. Marshall cried and dropped the knife on the floor. She looked around at her now destroyed house. She hoped that this was enough to make their lives go back to normal. 
+
+The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there and the Marshall house was a noticeable reminder of what had happened. 
 
 ---
 
