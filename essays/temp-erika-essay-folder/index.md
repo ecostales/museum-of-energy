@@ -21,14 +21,74 @@ tags:
 
 # The Witch Hunt
 
-## The Hunt
+## The Incident
 
-The town of Salem was most well known for one thing: witches. There were many individuals that were condemned but their names are not remembered. There was one though, that everyone knew about. Sylvia Jones was the most famous witch from Salem. She was the most dangerous out of them all.  
+Sapphira and her mother, Margaret, were the best medicine makers in town. Their door was always open for neighbors to stop by and ask for help. Sapphira had watched her mother make medicine since she was a little girl. She was always fascinated by the way her mother crushed herbs and helped people. She was finally able to help when she turned fifteen, by gathering herbs from the nearby forest. That was still her main task five years later, but she grew to enjoy it.
 
-When the town went on the hunt for Sylvia Jones, they weren't expecting so many things to go wrong. It being night time gave its disadvantages but it seemed like the witch was trying to kill them all. The hunt started off quiet. All that could be heard was the crunch of the grass underneath everyone's feet. The entire town was scattered around with torches and steel weapons. But there was no sight of the witch. It wasn't until a group of three men wandered toward the forest nearby did they spot her. 
+This morning she set out at dawn with her basket in her hand. She kicked puffs of dirt as she walked on the path towards the woods. She swung her basket back and forth as she walked. She waved good morning to the few neighbors who liked her. She greeted the ones who didn't as well, but they ignored her. She kept her smile on her face though.
+
+Alone, she walked into the woods. She collected an assortment of plants. Some feverfew, betony, and fennel seeds. There wasn’t much today in this section of the woods. Her trip was shorter than usual but she was able to get her basket halfway full. 
+
+She made it home around mid-day. Her mother was grinding up feverfew at the table.
+
+"Herb delivery," she said placing the basket next to her mother.
+
+Margaret picked up some betony and examined it. "This is a healthy one. Haven't found a good one of these in a couple of weeks."
+
+"A small patch of them were hidden behind a tree."
+
+"Separate them for me, would you." Her mother said once she was finished examining them.
+
+Sapphira moved to the shelves behind them. She placed each herb in their labeled basket. She was lucky to have found some betony. The basket was almost empty. When she was done sorting almost all the baskets were full.
+
+"Do you want me to go out tomorrow and get some more feverfew?" she asked her mother.
+
+"That would be great. I need to make a lot of headache medicine." Margaret said as she looked at the baskets. "Mrs. Benson has asked for some. She’s been bedridden for days."
+
+Sapphira nodded. "I’ll find some tomorrow morning." She walked to the other room.
+
+"Oh dear," her mother called her back. "Can you take these to Mrs. Marshall." She handed her a bottle of liquid. “Her boy also has the worst headache. Something must be going around.”
+
+"Of course." She packed the bottle in her basket and left the house.
+
+Mrs. Marshall lived ten houses down. She was always coming to them for help. It seemed that her family were constantly getting sick or injured. Sapphira couldn't count how many times she had been to the Marshall residents with medicine. To her it seemed like she was there every week. She knocked on the door softly and waited.
+
+"Hello, dear," Mrs. Marshall greeted once she opened the door.
+
+"Hello Mrs. Marshall, I have the medicine you ordered."
+
+She opened the door wider for her to come in. "Oh, wonderful! Henry's been stuck in bed for days. He needed your mother's expertise."
+
+Sapphira was led through the house to Henry's bed. The boy was laying there pale with a thin layer of sweat on his face. She took out the bottle of wine, handing it over. She went over all of the instructions on when Henry should drink it. Mrs. Marshall listened attentively and nodded at everything she said.
+
+"I hope he starts feeling better," she said, once she was done explaining.
+
+"I know he will. Your mother's medicine never fails."
+
+She left the house with a smile on her face and some coins in her hand. This is what she loved about her and her mother's business. Seeing the relieved and grateful faces was what she loved. She hoped she could continue to help people in the town just like her mother.
+
+She was ready to relax when she went home but was stopped before she made it to her room. 
+
+"Sapphira, I need you to find some Mugwort right away. Mrs. Baker requested immediate medicine, but I don't have any more Mugwort left. There should be some by the lake."
+
+Sapphira sighed. "Fine. Its about to get dark though?"
+
+"Take a torch."
+
+She went out into the woods with a torch in her hand. The sun hadn't completely gone down yet but it had already passed under the horizon. There was a light orange glow in the sky. She had amount twenty minutes before it would be dark. She struggled to find the herb but luckily found a small patch of it by the lake like her mother said. 
 
 {% capture chile_nm_text %}
-From their account, they said that she was walking around in the woods by herself. When they spotted her she immediately tried to run away. Her faced held a look of anger that they found her. She ran deeper in the woods, as they followed closely behind. One of the men was able to catch up and pulled her back by a tug on the back of her shirt. She swung at the man's face with her hands. He recalled seeing unusually long nails on her hands. They were like claws trying to scratch his eyes out. The other two caught up and start to restrain her. She fought back with almost superhuman strength, they said. They didn't even see it coming but a light cut through the night as she pushed them away. 
+It was dark on the walk back. She had to weave through the dark woods. Her torch only provided a little bit of light. She suddenly tripped over a tree root and fell forward. She caught herself but her torch fell out of her hands. It landed at the base of a tree. She heard the crackling of wood first. When she looked up fire was traveling up the truck of the tree from her torch. 
+
+She gasped. The flames ate away and the wooden trunk. They traveled up and extended to each of the trees branches. The crackle of the wood roared in her ears. She watched in horror was the fire spread in nearby trees. The wood of the trees caught the flame immediately. 
+
+"Oh no!"
+
+She picked up her torch and ran. There was nothing she could do to stop the fire. She had to get out of the woods. Warmth prickled at her skin as the fire grew larger behind her. The entire forest became hot as she ran. Sweat was running down her face. Luckily, she made it out of woods in time, but she could still hear the fire behind her. 
+
+"Mother!" she shouted when she made it home.
+
+Her mother came running out. "What's wrong?"
 {% endcapture %}
 
 {% include images/figure-wrap.html
@@ -40,13 +100,15 @@ From their account, they said that she was walking around in the woods by hersel
   text=chile_nm_text
 %}
 
-All three of them looked up from the ground to find her gone. She was nowhere to be seen. The only thing in her place was the burning of a tree. The flames ate away and the wooden trunk. They traveled up and extended to each of the trees branches. The crackle of the wood roared in their ears. In horror, they watched as the fire spread to the nearby trees. The wood of the trees caught the flame immediately. Warmth prickled at their skin as the fire grew larger, moving to the next closest tree.[^1]
+Sapphira didn't have to respond. The glow of the fire in the woods caught her mother's attention. She looked at the flames in horror. Sapphira's cry caught attention of the neighbors. One by one they came out of their houses and looked at the flames. Loud gasps came from everybody. Some were looking at her with anger, seeing the torch in her hands. 
 
-[^1]: Wood was the major form of fuel during this time period. It was mostly used as a heat and light source. Historic Bethlehem Collections, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University, 2009).   
+Suddenly, there was a loud cry. Everyone turned to the noise and crowded around a house. They were crowding around the Marshall residence. People were then carrying a small body from the house. Sapphira gasped. It was Henry. Their medicine didn't happen. First the fire and now Henry. What else could go wrong?
 
-She had done this. She had started this fire. The three men ran away barely escaping the growing flames. The forest became hot as they ran. Sweat was running down their faces. She had set the wood on fire to burn them to death. The three men were able to make it out of the woods before the fire clung to their clothes. They watched as the fire spread across the forest line, stopping them from going back in. 
+"It's their fault!" someone shouted in the crowd. “He got worse after drinking that wine and the fire was a warning!” Sapphira tried to see who it was but her mother pulled her back.
 
-She was still in there. She created this to prevent them from chasing her. The wood of the trees were helping her. She was able to control them. 
+"Let's go," she sounded scared.
+
+More shouting followed but she couldn't make out what was being said. Her mother slammed the door behind them before securing it shut. She didn't know what was happening. But her mother was scared for a reason. 
 
 ## The Capture
 
