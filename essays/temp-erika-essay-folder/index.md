@@ -87,10 +87,6 @@ She gasped. The flames ate away and the wooden trunk. They traveled up and exten
 She picked up her torch and ran. There was nothing she could do to stop the fire. She had to get out of the woods. Warmth prickled at her skin as the fire grew larger behind her. The entire forest became hot as she ran. Sweat was running down her face. Luckily, she made it out of woods in time, but she could still hear the fire behind her. 
 {% endcapture %}
 
-"Mother!" she shouted when she made it home.
-
-Her mother came running out. "What's wrong?"
-
 {% include images/figure-wrap.html
   image-path="images/burning-tree.png"
   image-position="right"
@@ -99,6 +95,10 @@ Her mother came running out. "What's wrong?"
   caption="A tree burning. [Dreamstime](https://www.dreamstime.com/burning-tree-misty-forest-single-red-leaves-its-base-reflecting-still-pool-water-image334263188), open access."
   text=chile_nm_text
 %}
+
+"Mother!" she shouted when she made it home.
+
+Her mother came running out. "What's wrong?"
 
 Sapphira didn't have to respond. The glow of the fire in the woods caught her mother's attention. She looked at the flames in horror. Sapphira's cry caught attention of the neighbors. One by one they came out of their houses and looked at the flames. Loud gasps came from everybody. Some were looking at her with anger, seeing the torch in her hands. 
 
