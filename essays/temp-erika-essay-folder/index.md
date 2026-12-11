@@ -188,6 +188,8 @@ Others in the town moved on with their lives, but the didn't forget about what h
 "Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft." [^6]
 
 [^6]: These markings are associated with the Virgin Mary and the Marian cult. They may appear as an M, and AM, or conjoined V's to form a W. ArchiWest, *Witches, Carpenters & Masons - what's in a mark?* (Archiwest, 2021).
+
+"Where do we carve it?" a woman asked.
 {% endcapture %}
 
 {% include images/figure-wrap.html
@@ -197,9 +199,7 @@ Others in the town moved on with their lives, but the didn't forget about what h
   alt-text="Stone hearth with wooden mantel and witch mark."
   caption="Stone hearth with wooden mantel and witch mark."
   text=chile_nm_text
-%}
-
-"Where do we carve it?" a woman asked. 
+%} 
 
 "Carve it in any place on your home. It can be outside of your house or inside. All that matters is that this symbol is deeply carved into the wood." 
 
