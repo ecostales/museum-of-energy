@@ -195,7 +195,7 @@ After that the whole town did exactly that. People were carving the letters on t
 {% endcapture %}
 
 {% include images/figure-wrap.html
-  image-path="images/hearth-front.png"
+  image-path="images/hearth-front.jpg"
   image-position="right"
   image-width="50%"
   alt-text="Stone hearth with wooden mantel and witch mark."
