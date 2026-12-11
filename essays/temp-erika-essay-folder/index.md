@@ -198,20 +198,12 @@ This is how you will create footnotes on your webpage.[^8]
 
 [^8]: Author, *Title* (Publisher, Year), 00.
 
-## This is a section header - replace this text with a section title for your web essay
-
-This is sample text that you will replace. You will be expected to think about an object to your topic in the History of Energy. Then you will trace online an image that could best help generate a 3D printed object. Your own website will be under construction and published via GitHub. 
-
-## This is a section header - replace this text with a section title for your web essay
-
-This is sample text that you will replace. Please note that, depending on the complexity of your object, the 3D printing can take any where from 6 hours-48 hours. The submission of the physical object that you printed, an image of which will be uploaded on the website, with an accompanying text of 1000-1200 words will be considered to be the final submission. 
-
-{% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
-
-Add as many sections as your webpage essay needs. Delete the ones it does not.
-
 ---
 
 ## Bibliography
 
-- Author. *Title*. Publisher, Year.
+- Adunbi, Omolade. *Oil Wealth and Insurgency in Nigeria*. Indiana University Press, 2015.
+- ArchiWest. *Witches, Carpenters & Masons - what's in a mark?*. Archiwest, 2021.
+- Collection at Historic Bethlehem. *Colonial America's Pre-Industrial Age of Wood and Water*. Penn State University.
+- Endres, Kirsten W.. *Plugged into the Good Life: Living Electrically through the Ages in Urban Vietnam*. Duke University Press, 2024.
+- Montaño, Diana. *Electrifying Mexico: Technology and the Transformation of a Modern City*. University of Texas Press, 2021.
