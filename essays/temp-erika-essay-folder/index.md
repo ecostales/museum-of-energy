@@ -190,10 +190,6 @@ Others in the town moved on with their lives, but the didn't forget about what h
 [^6]: These markings are associated with the Virgin Mary and the Marian cult. They may appear as an M, and AM, or conjoined V's to form a W. ArchiWest, *Witches, Carpenters & Masons - what's in a mark?* (Archiwest, 2021).
 {% endcapture %}
 
-After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^7] They felt that if they carved the mark there they were the most protected.
-
-[^7]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
-
 {% include images/figure-wrap.html
   image-path="images/hearth-front.jpg"
   image-position="right"
@@ -202,6 +198,10 @@ After that the whole town did exactly that. People were carving the letters on t
   caption="Stone hearth with wooden mantel and witch mark."
   text=chile_nm_text
 %}
+
+After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^7] They felt that if they carved the mark there they were the most protected.
+
+[^7]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
 
 The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there and the Marshall house was a noticeable reminder of what had happened.
 
