@@ -55,7 +55,9 @@ Sapphira nodded. "I’ll find some tomorrow morning." She walked to the other ro
 
 "Of course." She packed the bottle in her basket and left the house.
 
-Mrs. Marshall lived ten houses down. She was always coming to them for help. It seemed that her family were constantly getting sick or injured. Sapphira couldn't count how many times she had been to the Marshall residents with medicine. To her it seemed like she was there every week. She knocked on the door softly and waited.
+Mrs. Marshall lived ten houses down. She was always coming to them for help. It seemed that her family were constantly getting sick or injured. Sapphira couldn't count how many times she had been to the Marshall residents with medicine. To her it seemed like she was there every week. She knocked on the door softly and waited. [^3]
+
+[^3]: In modern society, women's primary responsibility are household duties. It is a notion of the good life in modern domestic spheres. Sapphira and Margaret have a business outside of the home. They are working women who deliver and get supplies outside of the home. Kirsten W. Endres, *Plugged into the Good Life: Living Electrically through the Ages in Urban Vietnam* (Duke University Press, 2024), 38.
 
 "Hello, dear," Mrs. Marshall greeted once she opened the door.
 
@@ -77,9 +79,9 @@ She was ready to relax when she went home but was stopped before she made it to 
 
 Sapphira sighed. "Fine. Its about to get dark though?"
 
-"Take a torch." [^3]
+"Take a torch." [^4]
 
-[^3]: Wood was the material most available and most easily shaped. In this case, wood was used to form a torch. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
+[^4]: Wood was the material most available and most easily shaped. In this case, wood was used to form a torch. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
 
 She went out into the woods with a torch in her hand. The sun hadn't completely gone down yet but it had already passed under the horizon. There was a light orange glow in the sky. She had amount twenty minutes before it would be dark. She struggled to find the herb but luckily found a small patch of it by the lake like her mother said. 
 
@@ -156,9 +158,9 @@ They were both dragged up off the floor and carried outside the church. They wer
 {% capture chile_nm_text %}
 There were familiar faces in the crowd. She saw her neighbors. The Marshalls. The Herts. Thomas was also standing in the crowd. He looked at her with sadness but something else was there. He seemed to have a knowing look in his eye. 
 
-"These two will be burned for the crime of witchcraft. They have been consulting evil to make substances for the town. They are not making medicine. They are making poison!" One of the men shouted into the crowd. [^4]
+"These two will be burned for the crime of witchcraft. They have been consulting evil to make substances for the town. They are not making medicine. They are making poison!" One of the men shouted into the crowd. [^5]
 
-[^4]: The Ugbo people believed that they had an acestral promise to their promise but the oil companies didn't uphold this because it wasn't a modern and widely adopted way of thinking. In the story, Sapphira and Margaret's mediicne making was not a modern practice, which is why it was viewed as witchcraft. Omolade Adunbi, *Oil Wealth and Insurgency in Nigeria* (Indiana University Press, 2015), 131.
+[^5]: The Ugbo people believed that they had an acestral promise to their promise but the oil companies didn't uphold this because it wasn't a modern and widely adopted way of thinking. In the story, Sapphira and Margaret's mediicne making was not a modern practice, which is why it was viewed as witchcraft. Omolade Adunbi, *Oil Wealth and Insurgency in Nigeria* (Indiana University Press, 2015), 131.
 
 There were collective gasps and murmuring. Sapphira looked at the ground. She couldn't stand to look at her neighbors after hearing the lies. She didn't want their looks of disgust to be the last things she saw. The man stood in front of her with a torch in his hand. He lit the wood underneath her feet. Warmth immediately prickled her skin. The man walked behind her and lit the wood underneath her mother's feet. 
 {% endcapture %}
@@ -182,19 +184,19 @@ The town went back to normal after the burning. Some of the neighbors looked at 
 
 Others in the town moved on with their lives, but the didn't forget about what happened. They remembered it clearly. Fear went through the entire town. There had been accusations and some burnings, but none of them impact the town like this one. People were scared of more evil festering in their town. The church became busier than ever. Everyone visited as much as they could. There was an emergency meeting held a couple days after the Johnson burning. 
 
-"Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft." [^5]
+"Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft." [^6]
 
-[^5]: These markings are associated with the Virgin Mary and the Marian cult. They may appear as an M, and AM, or conjoined V's to form a W. ArchiWest, *Witches, Carpenters & Masons - what's in a mark?* (Archiwest, 2021).
+[^6]: These markings are associated with the Virgin Mary and the Marian cult. They may appear as an M, and AM, or conjoined V's to form a W. ArchiWest, *Witches, Carpenters & Masons - what's in a mark?* (Archiwest, 2021).
 
-After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^6] They felt that if they carved the mark there they were the most protected.
+After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^7] They felt that if they carved the mark there they were the most protected.
 
-[^6]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
+[^7]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
 
-The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there. 
+The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there and the Marshall house was a noticeable reminder of what had happened. 
 
-This is how you will create footnotes on your webpage.[^7]
+This is how you will create footnotes on your webpage.[^8]
 
-[^7]: Author, *Title* (Publisher, Year), 00.
+[^8]: Author, *Title* (Publisher, Year), 00.
 
 ## This is a section header - replace this text with a section title for your web essay
 
