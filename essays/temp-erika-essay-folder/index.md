@@ -170,6 +170,16 @@ A sharp pain rushed through her body. The fire caught on the bottom of her dress
 
 ## The Aftermath
 
+The town went back to normal after the burning. Some of the neighbors looked at the Johnson home with sadness, some with disappointment, and some with disgust. Mrs. Marshall was distraught. The loss of her boy kept her up all night. But the news that her trusted neighbors were the ones that killed him made her feel awful. She didn't want to believe it. 
+
+Others in the town moved on with their lives, but the didn't forget about what happened. They remembered it clearly. Fear went through the entire town. There had been accusations and some burnings, but none of them impact the town like this one. People were scared of more evil festering in their town. The church became busier than ever. Everyone visited as much as they could. There was an emergency meeting held a couple days after the Johnson burning. 
+
+"Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft."
+
+After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes. They felt that if they carved the mark there they were the most protected. 
+
+The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there. 
+
 This is how you will create footnotes on your webpage.[^2]
 
 [^2]: Author, *Title* (Publisher, Year), 00.
