@@ -77,19 +77,19 @@ Sapphira sighed. "Fine. Its about to get dark though?"
 
 She went out into the woods with a torch in her hand. The sun hadn't completely gone down yet but it had already passed under the horizon. There was a light orange glow in the sky. She had amount twenty minutes before it would be dark. She struggled to find the herb but luckily found a small patch of it by the lake like her mother said. 
 
-{% capture chile_nm_text %}
 It was dark on the walk back. She had to weave through the dark woods. Her torch only provided a little bit of light. She suddenly tripped over a tree root and fell forward. She caught herself but her torch fell out of her hands. It landed at the base of a tree. She heard the crackling of wood first. When she looked up fire was traveling up the truck of the tree from her torch. 
 
+{% capture chile_nm_text %}
 She gasped. The flames ate away and the wooden trunk. They traveled up and extended to each of the trees branches. The crackle of the wood roared in her ears. She watched in horror was the fire spread in nearby trees. The wood of the trees caught the flame immediately. 
 
 "Oh no!"
 
 She picked up her torch and ran. There was nothing she could do to stop the fire. She had to get out of the woods. Warmth prickled at her skin as the fire grew larger behind her. The entire forest became hot as she ran. Sweat was running down her face. Luckily, she made it out of woods in time, but she could still hear the fire behind her. 
+{% endcapture %}
 
 "Mother!" she shouted when she made it home.
 
 Her mother came running out. "What's wrong?"
-{% endcapture %}
 
 {% include images/figure-wrap.html
   image-path="images/burning-tree.png"
