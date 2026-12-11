@@ -176,7 +176,9 @@ Others in the town moved on with their lives, but the didn't forget about what h
 
 "Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft."
 
-After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes. They felt that if they carved the mark there they were the most protected. 
+After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^1] They felt that if they carved the mark there they were the most protected.
+
+[^1]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
 
 The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there. 
 
