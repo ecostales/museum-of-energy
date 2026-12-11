@@ -192,11 +192,7 @@ After that the whole town did exactly that. People were carving the letters on t
 
 [^7]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
 
-The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there and the Marshall house was a noticeable reminder of what had happened. 
-
-This is how you will create footnotes on your webpage.[^8]
-
-[^8]: Author, *Title* (Publisher, Year), 00.
+The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there and the Marshall house was a noticeable reminder of what had happened.
 
 ---
 
