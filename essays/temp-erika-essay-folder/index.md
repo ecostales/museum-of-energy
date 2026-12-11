@@ -174,17 +174,19 @@ The town went back to normal after the burning. Some of the neighbors looked at 
 
 Others in the town moved on with their lives, but the didn't forget about what happened. They remembered it clearly. Fear went through the entire town. There had been accusations and some burnings, but none of them impact the town like this one. People were scared of more evil festering in their town. The church became busier than ever. Everyone visited as much as they could. There was an emergency meeting held a couple days after the Johnson burning. 
 
-"Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft."
+"Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft." [^1]
 
-After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^1] They felt that if they carved the mark there they were the most protected.
+[^1]: These markings are associated with the Virgin Mary and the Marian cult. They may appear as an M, and AM, or conjoined V's to form a W. ArchiWest, *Witches, Carpenters & Masons - what's in a mark?* (Archiwest, 2021).
 
-[^1]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
+After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^2] They felt that if they carved the mark there they were the most protected.
+
+[^2]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
 
 The town moved on from the events. Less people remembered what had happened. They had moved on. But the marks carved into their homes was a reminder of the evil that they thought was there. 
 
-This is how you will create footnotes on your webpage.[^2]
+This is how you will create footnotes on your webpage.[^3]
 
-[^2]: Author, *Title* (Publisher, Year), 00.
+[^3]: Author, *Title* (Publisher, Year), 00.
 
 ## This is a section header - replace this text with a section title for your web essay
 
