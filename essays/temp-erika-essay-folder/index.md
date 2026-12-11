@@ -188,11 +188,11 @@ Others in the town moved on with their lives, but the didn't forget about what h
 "Everyone needs to take precautions to protect themselves," the priest said. "Carve the letters to represent the Virgin of Virgins. Carve two V's together multiple times on or in your houses. This would protect you from witchcraft." [^6]
 
 [^6]: These markings are associated with the Virgin Mary and the Marian cult. They may appear as an M, and AM, or conjoined V's to form a W. ArchiWest, *Witches, Carpenters & Masons - what's in a mark?* (Archiwest, 2021).
+{% endcapture %}
 
 After that the whole town did exactly that. People were carving the letters on the wooden posts of their houses, their doors, and their porches. Most people though carved this symbol into the wooden mantel of their fireplaces. Their hearths were the central parts of their homes.[^7] They felt that if they carved the mark there they were the most protected.
 
 [^7]: Wood was the major form of fuel as a heat source. The hearth or fireplace was the palce that wood would be burned for usage. Collection at Historic Bethlehem, *Colonial America's Pre-Industrial Age of Wood and Water* (Penn State University).
-{% endcapture %}
 
 {% include images/figure-wrap.html
   image-path="images/hearth-front.jpg"
